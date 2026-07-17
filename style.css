@@ -1,0 +1,212 @@
+body{
+margin:0;
+font-family:Arial, sans-serif;
+background:#f2f2f2;
+}
+
+header{
+background:#0d1b52;
+color:white;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px;
+flex-wrap:wrap;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+font-weight:bold;
+}
+
+nav a:hover{
+color:#ffd700;
+}
+
+.banner{
+background:#5b21b6;
+color:white;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:60px;
+flex-wrap:wrap;
+}
+
+.texto-banner{
+width:50%;
+}
+
+.texto-banner h2{
+font-size:45px;
+}
+
+.texto-banner p{
+font-size:20px;
+margin-bottom:20px;
+}
+
+.imagen-banner{
+width:40%;
+text-align:center;
+}
+
+.imagen-banner img{
+width:350px;
+max-width:100%;
+}
+
+button{
+background:white;
+color:#5b21b6;
+padding:15px;
+border:none;
+border-radius:8px;
+font-size:18px;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+background:#0d1b52;
+color:white;
+}
+
+.productos{
+padding:50px;
+text-align:center;
+}
+
+.contenedor{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.producto{
+background:white;
+width:220px;
+padding:20px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,.2);
+text-align:center;
+transition:0.3s;
+}
+
+.producto:hover{
+transform:scale(1.05);
+}
+
+.producto img{
+width:180px;
+height:180px;
+object-fit:contain;
+margin-bottom:15px;
+}
+
+.servicios{
+padding:50px;
+background:#eef2ff;
+text-align:center;
+}
+
+.servicios h2{
+color:#0d1b52;
+margin-bottom:30px;
+}
+
+.nosotros{
+background:linear-gradient(90deg,#0d1b52,#5b21b6);
+color:white;
+padding:70px 20px;
+text-align:center;
+}
+
+.nosotros h2{
+font-size:38px;
+margin-bottom:20px;
+border-bottom:3px solid white;
+display:inline-block;
+padding-bottom:10px;
+}
+
+.nosotros p{
+max-width:850px;
+margin:auto;
+font-size:18px;
+line-height:30px;
+}
+
+.beneficios{
+background:white;
+padding:50px;
+text-align:center;
+}
+
+.contacto{
+background:#0d1b52;
+color:white;
+text-align:center;
+padding:60px;
+}
+
+.contacto h2{
+font-size:35px;
+margin-bottom:20px;
+}
+
+.contacto p{
+font-size:18px;
+margin:10px 0;
+}
+
+footer{
+background:#06113c;
+color:white;
+text-align:center;
+padding:30px;
+}
+.lema{
+background:#5b21b6;
+color:white;
+text-align:center;
+padding:60px 20px;
+}
+
+.lema h2{
+font-size:34px;
+margin-bottom:15px;
+}
+
+.lema p{
+font-size:18px;
+max-width:700px;
+margin:auto;
+line-height:28px;
+}
+.logo{
+    color:white;
+    font-size:30px;
+    font-weight:bold;
+    line-height:1;
+}
+
+.logo p{
+    font-size:14px;
+    font-weight:normal;
+    margin:8px 0 0;
+}
+nav{
+    display:flex;
+    align-items:center;
+    gap:25px;
+}
+
+.iconos{
+    font-size:22px;
+    margin-left:10px;
+    cursor:pointer;
+}
